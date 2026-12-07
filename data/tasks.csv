@@ -1,0 +1,13 @@
+task_id,title,owner,status,priority,due_date,notes
+T-001,Define project scope and success metrics,Alex,Done,High,2026-12-02,Approved by sponsor
+T-002,Collect baseline data from the current process,Priya,Done,High,2026-12-04,200 records pulled
+T-003,Build the data cleaning script,Sam,Done,Medium,2026-12-08,Handles missing values
+T-004,Draft the dashboard layout,Jordan,In Progress,Medium,2026-12-14,Waiting on final KPI list
+T-005,Automate the weekly data refresh,Sam,In Progress,High,2026-12-16,Testing on a sample file
+T-006,Write the user guide,Priya,In Progress,Low,2026-12-18,First draft 60% done
+T-007,Get access to the production database,Alex,Blocked,High,2026-12-05,Waiting on IT approval
+T-008,Integrate the reporting tool with Jira,Jordan,Blocked,Medium,2026-12-12,Needs API token from admin
+T-009,Run a pilot with two teams,Casey,Not Started,High,2026-12-18,Starts after the refresh is automated
+T-010,Collect pilot feedback,Casey,Not Started,Medium,2026-12-22,
+T-011,Present results to leadership,Alex,Not Started,High,2026-12-29,
+T-012,Document lessons learned,Priya,Not Started,Low,2027-01-05,

@@ -1,0 +1,26 @@
+# Settings for the weekly status report generator.
+# Change these values, re-run the script, and the report updates.
+
+project_name: "Workflow Automation Pilot"
+program_manager: "Your Name"
+
+# The reporting week (Monday to Sunday)
+week_start: "2026-12-07"
+week_end: "2026-12-13"
+
+# Where to read tasks from and where to write the report
+input_csv: "data/tasks.csv"
+output_dir: "reports"
+
+# The exact words used in the "status" column of the CSV
+status_labels:
+  completed: "Done"
+  in_progress: "In Progress"
+  blocked: "Blocked"
+  not_started: "Not Started"
+
+# Which sections appear in the report, in this order
+sections:
+  - completed
+  - in_progress
+  - blocked
