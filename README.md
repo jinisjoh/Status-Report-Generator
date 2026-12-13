@@ -8,12 +8,17 @@ A small technical program management (TPM) system: program data in CSV and YAML,
 
 ## How it fits together
 
-```mermaid
-flowchart LR
-    A[CSV + YAML<br/>tasks, milestones, risks,<br/>decisions, release criteria] --> B[executive_report.py<br/>validate and summarize]
-    B --> C[Markdown report]
-    C -->|paste, or publish_to_confluence.py| D[Confluence TPM Central Hub]
-    E[pytest + GitHub Actions] -.tests.-> B
+```text
+CSV + YAML data (tasks, milestones, risks, decisions, release criteria)
+        |
+        v
+executive_report.py: validate and summarize  <-- tested by pytest + GitHub Actions
+        |
+        v
+Markdown report
+        |   paste, or publish_to_confluence.py
+        v
+Confluence TPM Central Hub
 ```
 
 ## Why I built it
