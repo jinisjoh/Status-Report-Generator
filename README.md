@@ -77,14 +77,14 @@ See the [full report](reports/executive_report_2026-12-13.md).
 | `docs/` | Setup guide and screenshots |
 | `tests/` | pytest tests, run by GitHub Actions on every push and pull request |
 
-<!-- After you build the space, remove these comment marks and add your screenshots.
+
 ## Screenshots
 
 ![TPM Central Hub](docs/screenshots/01_central_hub.png)
 ![Onboarding checklist](docs/screenshots/02_onboarding.png)
 ![Risk tracker](docs/screenshots/03_risk_tracker.png)
 ![Weekly management report](docs/screenshots/04_weekly_report.png)
--->
+
 
 ## Author
 
