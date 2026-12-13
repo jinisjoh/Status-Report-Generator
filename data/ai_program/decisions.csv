@@ -1,0 +1,4 @@
+decision_id,date,decision,owner,rationale
+D-01,2026-11-20,Support Linux only for version 1.0,Sofia,Matches the pilot teams' environment
+D-02,2026-12-08,Ship the Python API first and move C++ bindings to version 1.1,Devin,Protects the code freeze date
+D-03,2026-12-10,All integration tests must pass before code freeze,Priya,Avoids carrying known defects into the release candidate

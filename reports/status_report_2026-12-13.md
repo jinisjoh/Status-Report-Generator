@@ -1,7 +1,7 @@
 # Weekly Status Report: Workflow Automation Pilot
 
 **Week:** 2026-12-07 to 2026-12-13  
-**Prepared by:** Your Name
+**Prepared by:** Seojin (Jini) Oh
 
 ## Summary
 

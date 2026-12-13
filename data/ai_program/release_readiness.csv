@@ -1,0 +1,8 @@
+criterion_id,criterion,owner,status,evidence
+RR-01,Required version 1.0 features complete,Devin,Pass,Milestone M-04 closed
+RR-02,Unit tests pass in continuous integration,Omar,Pass,Latest main branch run
+RR-03,Integration tests pass,Priya,Fail,Intermittent runner failures (R-02)
+RR-04,Performance meets the agreed target,Marcus,Not Run,Baseline not yet recorded
+RR-05,Third-party license review complete,Sofia,Not Run,Waiting on legal (R-03)
+RR-06,User documentation published,Lena,Not Run,Drafts in review
+RR-07,Rollback plan reviewed,Omar,Not Run,Planned for release candidate week

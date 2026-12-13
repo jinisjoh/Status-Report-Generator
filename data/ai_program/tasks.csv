@@ -1,0 +1,15 @@
+task_id,title,owner,status,priority,due_date,notes
+LT-101,Write product requirements and success metrics,Sofia,Done,High,2026-11-13,Signed off by engineering and product
+LT-102,Design the public Python API,Devin,Done,High,2026-11-25,Reviewed in architecture meeting
+LT-103,Implement model loading and text generation,Devin,Done,High,2026-12-09,Merged to main
+LT-104,Set up continuous integration for unit tests,Omar,Done,High,2026-12-04,Runs on every pull request
+LT-105,Draft the getting started guide,Lena,Done,Medium,2026-12-11,First version in review
+LT-106,Build the performance benchmark suite,Marcus,In Progress,High,2026-12-16,Waiting for dedicated GPU time
+LT-107,Add streaming output support,Devin,In Progress,Medium,2026-12-18,Core logic complete
+LT-108,Write integration tests,Priya,In Progress,High,2026-12-11,Flaky test runners slowing progress
+LT-109,Document the API reference,Lena,In Progress,Medium,2026-12-22,Updating for latest API changes
+LT-110,Stabilize the integration test runners,Omar,Blocked,High,2026-12-10,Needs a runner image update
+LT-111,Complete third-party license review,Sofia,Blocked,High,2026-12-18,Waiting on legal reviewer
+LT-112,Run the release candidate test plan,Priya,Not Started,High,2027-01-20,Starts after code freeze
+LT-113,Recruit two pilot user teams,Sofia,Not Started,Medium,2026-12-23,Candidate list drafted
+LT-114,Write release notes,Lena,Not Started,Low,2027-01-29,

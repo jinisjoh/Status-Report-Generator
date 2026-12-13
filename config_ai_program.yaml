@@ -1,0 +1,20 @@
+# Settings for the weekly executive report (sample AI software program).
+# All program data is fictional.
+
+project_name: "Project Lantern: LLM Inference SDK 1.0"
+program_manager: "Seojin (Jini) Oh"
+
+# The reporting week (Monday to Sunday)
+week_start: "2026-12-07"
+week_end: "2026-12-13"
+
+# How far ahead "upcoming" looks, and how far back "recent decisions" looks
+lookahead_days: 14
+lookback_days: 14
+
+tasks_csv: "data/ai_program/tasks.csv"
+milestones_csv: "data/ai_program/milestones.csv"
+risks_csv: "data/ai_program/risks.csv"
+decisions_csv: "data/ai_program/decisions.csv"
+readiness_csv: "data/ai_program/release_readiness.csv"
+output_dir: "reports"

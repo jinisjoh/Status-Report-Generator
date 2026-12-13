@@ -1,0 +1,9 @@
+milestone_id,name,owner,due_date,status,depends_on
+M-01,Program kickoff,Sofia,2026-11-02,Done,
+M-02,Requirements sign-off,Sofia,2026-11-13,Done,M-01
+M-03,Architecture review,Devin,2026-11-25,Done,M-02
+M-04,Core API feature complete,Devin,2026-12-11,Done,M-03
+M-05,Performance benchmark baseline,Marcus,2026-12-18,At Risk,M-04
+M-06,Code freeze,Devin,2027-01-08,On Track,M-05
+M-07,Release candidate and QA sign-off,Priya,2027-01-22,Not Started,M-06
+M-08,Version 1.0 general availability,Sofia,2027-02-05,Not Started,M-07
