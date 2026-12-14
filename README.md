@@ -4,7 +4,7 @@
 
 A small technical program management (TPM) system: program data in CSV and YAML, Python that checks it and writes a leadership report, and page content for a five-page Confluence knowledge hub.
 
-> Personal portfolio project. The program, people and numbers are fictional. It is not affiliated with or endorsed by NVIDIA or any other company.
+> Personal portfolio project. The program, people and numbers are fictional. It is not affiliated with or endorsed by any other company.
 
 ## How it fits together
 
